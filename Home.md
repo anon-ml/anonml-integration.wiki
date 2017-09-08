@@ -2,11 +2,11 @@
 
 # Setup
 Individual instructions are given on the module pages
-[[Document Management]]
-[[Machine Learning based Recognition]]
-[[Rulebased Recognition]]
-[[Web]]
-[[Admin UI]]
+* [[Document Management]]
+* [[Machine Learning based Recognition]]
+* [[Rulebased Recognition]]
+* [[Web]]
+* [[Admin UI]]
 
 ## Common prerequisites
 All AnonML services need access to MongoDB instance running on port 27017.
@@ -21,4 +21,3 @@ The integration repository contains a docker file which installs all components.
 * `docker run <some name> -p 9000:9000 -p 7000:7000`
 * open `http://localhost:9000` to access the UI
 * use `http://localhost:7000` to see the admin ui
-
