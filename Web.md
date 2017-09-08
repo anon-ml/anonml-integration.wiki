@@ -1,0 +1,15 @@
+# Description
+Serves the web-app and is the only endpoint for it. So every request by the frontend is directed to this module, which then calls the other modules as they are needed. For example if a file is uploaded the frontend sends it to the anonml-web module, which then sends it to the document-management module to set up the Document object. The annotation services of the recognition-ml and the recognition-rulebase modules are also called to update the document with anonymization suggestion. Basically the anonml-web module leads the most requests between the modules to keep it organized.
+
+# API
+
+The Api path accessed by the frontend and by the admin ui.
+
+| Method | Path                  | Result | Comment |
+|--------|-----------------------|--------|---------|
+| GET    | /                     | the index page of the frontend  | to deliver the frontend code |
+| GET    | /api/save/{id}        | opens window to save the anonymized document | expects the id of the document to export |
+| GET    | /ml/retrain/ | true if retraining was successful | starts the retraining process of GermaNER with the saved training data |
+| GET    | /api/labels | list of Labels |  |
+| POST   | /api/upload     | the resulting Document object | calls the annotation services to get anonymization suggestions |
+| POST   | /api/update/anonymizations/{id}| true if the updating worked  | expects the document id in the path and the manually corrected list of Anonymization objects as request body; Evaluation data is calculated; Training data is expanded |
