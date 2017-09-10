@@ -8,3 +8,12 @@ After that `mvn clean install` is enough.
 
 # API
 The rule based service is accessable under `http://localhost:9002`
+
+| Method | Path                  | Result | Comment |
+|--------|-----------------------|--------|---------|
+| POST    | /rules/annotate/{documentId} | List of created anonymizations |         |
+|GET|/api/rule/{ruleId} | the rule ||
+|GET|/api/rule|all rules ||
+|DELETE|/api/rule/{ruleId}||deletes the rule |
+|POST|/api/rule|the created rule|body needs to be a rule|
+|PUT|/api/rule/{id}|the updated rule|body needs to be a rule|
