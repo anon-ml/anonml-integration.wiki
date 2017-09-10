@@ -8,6 +8,16 @@ Individual instructions are given on the module pages
 * [[Web]]
 * [[Admin UI]]
 
+## Build order
+To build the project locally, execute `mvn clean install` on the projects in this order:
+
+1. Core
+2. Document Management
+3. Rulebased
+4. Machine Learning
+5. Web
+6. Admin
+
 ## Common prerequisites
 All AnonML services need access to MongoDB instance running on port 27017.
 It is recommended to have at least 6GB of free RAM.
