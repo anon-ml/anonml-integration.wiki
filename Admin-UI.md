@@ -4,6 +4,7 @@ The Admin UI enables the user to:
 * view, edit and create rules
 * down- and upload training data for GermaNER
 * trigger retraining
+* obtain logfiles
 
 # Installation
 There are no additional dependencies.
