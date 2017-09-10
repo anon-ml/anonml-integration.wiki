@@ -3,6 +3,7 @@ Serves the web-app and is the only endpoint for it. So every request by the fron
 
 # API
 The Frontend can be accessed via `http://localhost:9000`
+
 The Api path accessed by the frontend and by the admin ui.
 
 | Method | Path                  | Result | Comment |
