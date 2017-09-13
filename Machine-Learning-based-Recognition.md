@@ -22,7 +22,8 @@ To be able to run (e.g. with `spring-boot:run`) the machine learning module, it 
 2. Place it in ./src/main/resources/GermaNER of the service module of the cloned anonml-recognition-ml project
 
 # API
-The Api path to access the functionalities of the machine learning module.
+The Api pathes to access the functionalities of the machine learning module.
+The ml based service is accessable under http://localhost:9003
 
 | Method | Path                  | Result | Comment |
 |--------|-----------------------|--------|---------|
