@@ -7,7 +7,7 @@ Before installing the rule based service, `core` and `document management` need 
 After that `mvn clean install` is enough.
 
 # API
-The rule based service is accessable under `http://localhost:9002`
+The rule based service is accessible under `http://localhost:9002`
 
 | Method | Path                  | Result | Comment |
 |--------|-----------------------|--------|---------|
