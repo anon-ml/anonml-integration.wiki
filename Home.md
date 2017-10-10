@@ -25,10 +25,11 @@ It is recommended to have at least 6GB of free RAM.
 
 ## Docker
 The integration repository contains a docker file which installs all components.
+1. Give docker about 6 GB of ram
+2. Clone https://github.com/anon-ml/anonml-integration/tree/release and check out the release branch
+3. cd into ‚complete‘ and run `docker build . --build-arg user=yourgithubusername:yourgithubpassword --build-arg branch=release -t anonml/release --no-cache` (this might take a while)
+4. start with `docker run -p 9000:9000 -p 7000:7000 -p9333:9333 anonml/release` (takes some minutes as well)
+* open http://localhost:9000 to access the UI
+* use http://localhost:7000/admin to see the admin ui
+* use http://localhost:7000 to load the document management page
 
-* Change DockerFS to `aufs`
-* cd into the `complete` directory
-* run `docker build . --build-arg user=<githubusername>:<githubpassword> --build-arg branch=release -t anonml/all --no-cache`
-* `docker run <some name> -p 9000:9000 -p 7000:7000`
-* open `http://localhost:9000` to access the UI
-* use `http://localhost:7000` to see the admin ui
