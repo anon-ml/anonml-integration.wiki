@@ -7,6 +7,7 @@ Individual instructions are given on the module pages
 * [[Rulebased Recognition]]
 * [[Web]]
 * [[Admin UI]]
+* [[GUI]]
 
 ## Build order
 To build the project locally, execute `mvn clean install` on the projects in this order:
