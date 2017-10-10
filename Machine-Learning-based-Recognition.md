@@ -27,8 +27,8 @@ To be able to run (e.g. with `spring-boot:run`) the machine learning module, it 
 
 
 # API
-The Api pathes to access the functionalities of the machine learning module.
-The ml based service is accessable under http://localhost:9003
+The Api paths to access the functionalities of the machine learning module.
+The ml based service is accessible under http://localhost:9003.
 
 | Method | Path                  | Result | Comment |
 |--------|-----------------------|--------|---------|
