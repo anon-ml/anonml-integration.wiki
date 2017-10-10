@@ -3,4 +3,4 @@ Contains util classes which may be used in all AnonML modules (Anonymization, La
 
 # Setup
 
-Needs to be installed in the local maven repository so that every module can access it over the pom. For this porpuse it is necessary to clone it (e.g. via. https://github.com/anon-ml/anonml-core.git) and then install it via mvn install
+Needs to be installed in the local maven repository so that every module can access it over the pom. For this porpuse it is necessary to `clone` it (e.g. via. https://github.com/anon-ml/anonml-core.git) and then install it via `mvn clean install`
