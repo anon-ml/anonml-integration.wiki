@@ -1,6 +1,6 @@
 # Description
 
-# Setup
+# Installation
 Individual instructions are given on the module pages
 * [[Document Management]]
 * [[Machine Learning based Recognition]]
