@@ -1,7 +1,7 @@
 # Description
-This module is responsible for the annotation of the tokenized judment, with help of machine learning (GermaNER). Furthermore, it processes those annotations to be able to use them as anonymizations. After all found anonymizations were reviewed and reworked by human interaction the training data is build of this information and appended to the already contained training data to later on train the model. The functionality of GermaNER is also used for retraining the model.
+This module is responsible for the annotation of the tokenized judment, with help of machine learning ([GermaNER](https://github.com/tudarmstadt-lt/GermaNER)). Furthermore, it processes those annotations to be able to use them as anonymizations. After all found anonymizations were reviewed and reworked by human interaction the training data is build of this information and appended to the already contained training data to later on retrain the model to improve the pre annotation. The functionality of GermaNER is also used for retraining the model.
 # Installation
-To be able to run (e.g. with `spring-boot:run`) the machine learning module, it is necessary to fulfill a few set up steps:
+To be able to run (e.g. with `spring-boot:run`) the machine learning module, it is necessary to fulfill a few setup steps:
 ### Clone the Project
 1. `Clone` anonml-recognition-ml from <https://github.com/anon-ml/anonml-recognition-ml.git>
 
@@ -20,6 +20,11 @@ To be able to run (e.g. with `spring-boot:run`) the machine learning module, it 
 ### Feature file
 1. [Download](https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/data.zip) the feature file
 2. Place it in ./src/main/resources/GermaNER of the service module of the cloned anonml-recognition-ml project
+
+### Model.jar position
+1. Open the AnnotationService.java (_anonml-recognition-ml/service/src/main/java/ml/anon/recognition/machinelearning/service/AnnotationService.java_)
+2. Edit the `pathToModel` constant (this constant should hold the path to the model.jar, on default it is contained in _anonml-recognition-ml/service/src/main/resources/GermaNER/model/_)
+
 
 # API
 The Api pathes to access the functionalities of the machine learning module.
