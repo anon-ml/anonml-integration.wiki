@@ -26,18 +26,19 @@ The frontend only communicates with the web module via http.
 | GET    | /api/save/ |  | opens a window to save the anonymized document |
 
 # Implement changes
+Changing something in the frontend requires to set up an Angular project (you need to have installed the [angular-cli](https://github.com/angular/angular-cli/wiki)):
+
 ### Set up
-To change something in the frontend it is necessary to set up a Angular Project (you need to have installed the [angular-cli](https://github.com/angular/angular-cli/wiki)):
-* `clone` the frontend code (e.g. via <https://github.com/anon-ml/anonml-gui.git>) 
-* To get angular resources create a new project with `ng new anon-gui`
+* `Clone` the frontend code (e.g. via <https://github.com/anon-ml/anonml-gui.git>) 
+* To get the resources create a new project with `ng new anon-gui`
 * Now copy the node_mudules folder to your cloned project
-* [Install bootstrap](https://github.com/angular/angular-cli/wiki/stories-include-bootstrap)
+* [Install Bootstrap](https://github.com/angular/angular-cli/wiki/stories-include-bootstrap)
 
 It is possible to start up the frontend by `ng serve` to see changes directly without starting up the whole backend.
 
 ### Build
-With `ng build` the whole frontend code (Typescript and HTML source) is compiled into Javascript to deliver it over the backend. The compiled source can be found under the **/dist** folder. 
+With `ng build` the whole frontend code (Typescript and HTML source) is compiled into Javascript to deliver it over the backend. The compiled source can be found under the _/dist_ folder. 
 
 ### Deliver
-The content of the **/dist** folder has to be placed in the _anonml-web/src/main/resources/resources_ folder of the anonml-web module to be deliverd by the backend.
+The content of the _/dist_ folder has to be placed in the _anonml-web/src/main/resources/resources_ folder of the anonml-web module to be deliverd by the backend.
 
