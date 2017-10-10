@@ -28,7 +28,7 @@ The frontend only communicates with the web module via http.
 # Implement changes
 Changing something in the frontend requires to set up an Angular project (you need to have installed the [angular-cli](https://github.com/angular/angular-cli/wiki)):
 
-### Set up
+### Installation
 * `Clone` the frontend code (e.g. via <https://github.com/anon-ml/anonml-gui.git>) 
 * To get the resources create a new project with `ng new anon-gui`
 * Now copy the node_mudules folder to your cloned project
