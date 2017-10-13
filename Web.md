@@ -13,7 +13,7 @@ The Api paths which are accessed by the frontend and by the admin ui.
 
 | Method | Path                  | Result | Comment |
 |--------|-----------------------|--------|---------|
-| GET    | /                     | the index page of the frontend  | to deliver the frontend code |
+| GET    | /anonml               | the index page of the frontend  | to deliver the frontend code |
 | GET    | /api/save/{id}        | opens window to save the anonymized document | expects the id of the document to export |
 | GET    | /ml/retrain/ | true if retraining was successful | starts the retraining process of GermaNER with the saved training data |
 | GET    | /api/labels | list of Labels |  |
