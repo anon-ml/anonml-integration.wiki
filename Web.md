@@ -18,4 +18,4 @@ The Api paths which are accessed by the frontend and by the admin ui.
 | GET    | /ml/retrain/ | true if retraining was successful | starts the retraining process of GermaNER with the saved training data |
 | GET    | /api/labels | list of Labels |  |
 | POST   | /api/upload     | the resulting Document object | calls the annotation services to get anonymization suggestions |
-| POST   | /api/update/anonymizations/{id}| true if the updating worked  | expects the document id in the path and the manually corrected list of Anonymization objects as request body; Evaluation data is calculated; Training data is expanded |
+| POST   | /api/update/anonymizations/{id}/{version}| true if the updating worked  | expects the document id and the version of the document in the path and the manually corrected list of Anonymization objects as request body; Evaluation data is calculated; Training data is expanded |
