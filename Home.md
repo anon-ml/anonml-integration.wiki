@@ -4,6 +4,13 @@ Traditionell werden in Deutschland überwiegend Entscheidungen von Obergerichten
 Die Veröffentlichung von Gerichtsentscheidungen ist außerordentlich wichtig für Rechtsanwendung und Rechtswissenschaft. Dem Rechtsanwender erlaubt sie, Prognosen über den Verfahrensausgang anzustellen oder vorher sein Verhalten anzupassen. Der Rechtswissenschaftler kann die Funktionsweise des Rechtssystems untersuchen und Verbesserungsvorschläge machen. Für beide Zwecke sind aber auch Entscheidungen der Instanzgerichte wertvoll, da viele Rechtsstreite Obergerichten nicht erreichen und regionale oder personenabhängige Unterschiede in der Rechtsanwendung möglich sind.
 
 Mehr veröffentlichte Entscheidungen könnten auch die öffentliche Akzeptanz stärken. Zwar sind Gerichtsverfahren meist öffentlich, aber nur sporadisch besucht. Die Veröffentlichung der Entscheidungen würde hingegen jedermann transparenten Einblick in die Arbeit der Gerichte gewähren.
+
+Eine Teilautomatisierung des Anonymisierungsprozesses wurde bei AnonML mit der Hilfe eines Named Entity Recognizer (NER) und regulären Ausdrücken realisiert. Diese beiden Verfahren werden genutzt, um die für die Identifizierung einer Person kritischen Daten zu finden und diese dem Benutzer der Software als Anonymisierung vorzuschlagen. Ein Benutzer muss diese möglichen Anonymisierungen auf Richtigkeit und Vollständigkeit überprüfen. Überflüssige können abgelehnt, korrekte angenommen und fehlende hinzugefügt werden, um am Ende ein vollständig anonymisiertes Urteil zu erhalten. 
+
+Aus jedem bearbeiteten Urteil werden die gefundenen Anonymisierungen als Trainingsdaten für das Model des NER herangezogen, um das Finden der Vorschläge immer weiter zu verbessern. Das Training des Models kann per Knopfdruck erfolgen. Außerdem ist es möglich, Trainingsdaten zu exportieren oder zu importieren, um ein Backup zu erzeugen oder einzuspielen.
+
+Weiterhin besteht die Möglichkeit reguläre Ausrücke zu erstellen, um reguläre Dinge wie z.B. die IBAN zu erfassen.
+
 # Installation
 Individual instructions are given on the module pages
 * [[Document Management]]
