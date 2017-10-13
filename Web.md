@@ -1,8 +1,14 @@
 # Description
 Serves the web-app and is the only endpoint for it. So every request by the frontend is directed to this module, which then calls the other modules as they are needed. For example: if a file is uploaded, the frontend sends it to the anonml-web module, which then sends it to the document-management module to set up the Document object. The annotation services of the recognition-ml and the recognition-rulebase modules are also called to update the document with anonymization suggestions. Basically the anonml-web module leads the most requests between the modules to keep it organized.
 
+# Installation
+There are no additional dependencies.
+`mvn clean install`
+
+**Hint:** to use it locally it is necessary to set the _local_ property in the application.properties file to _true_
+
 # API
-The Frontend can be accessed via http://localhost:9000. 
+The Frontend can be accessed via http://localhost:9000/anonml. 
 The Api paths which are accessed by the frontend and by the admin ui.
 
 | Method | Path                  | Result | Comment |
