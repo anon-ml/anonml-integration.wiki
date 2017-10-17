@@ -2,7 +2,7 @@
 The document management service handles the upload of *PDF* documents. It extracts the plain text needed for further phases. Other than that, it can export finished documents to HTML.
 
 # Installation
-`mvn clean install`
+There are no additional dependencies. `mvn clean install`
 
 # API
 | Method | Path                  | Result | Comment |
