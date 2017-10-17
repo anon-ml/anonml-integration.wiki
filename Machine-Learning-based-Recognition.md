@@ -2,9 +2,6 @@
 This module is responsible for the annotation of the tokenized judment, with help of machine learning ([GermaNER](https://github.com/tudarmstadt-lt/GermaNER)). Furthermore, it processes those annotations to be able to use them as anonymizations. After all found anonymizations were reviewed and reworked by human interaction the training data is build of this information and appended to the already contained training data to later on retrain the model to improve the pre annotation. The functionality of GermaNER is also used for retraining the model.
 # Installation
 To be able to run (e.g. with `spring-boot:run`) the machine learning module, it is necessary to fulfill a few setup steps:
-### Clone the Project
-1. `Clone` anonml-recognition-ml from <https://github.com/anon-ml/anonml-recognition-ml.git>
-
 ### Install anonml-core
 1. `Clone` anonml-core from <https://github.com/anon-ml/anonml-core.git>
 2. run `mvn clean install` to install it in your local maven repository
@@ -16,6 +13,10 @@ To be able to run (e.g. with `spring-boot:run`) the machine learning module, it 
 ### Install GermaNER
 1. `Clone` <https://github.com/tudarmstadt-lt/GermaNER>
 2. run `mvn clean install -Drat.skip=true` to install GermaNER in your local maven repository
+
+### Clone the Project
+1. `Clone` anonml-recognition-ml from <https://github.com/anon-ml/anonml-recognition-ml.git>
+2. `mvn clean install`
 
 ### Feature file
 1. [Download](https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/data.zip) the feature file
