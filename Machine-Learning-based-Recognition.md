@@ -33,6 +33,8 @@ The ml based service is accessible under http://localhost:9003.
 | Method | Path                  | Result | Comment |
 |--------|-----------------------|--------|---------|
 | GET    | /ml/get/evaluation/data/ | evaluation data (F_1, Precision, Recall) |         |
+| GET    | /ml/get/evaluation/reset/ | resettet data |         |
+| GET    | /ml/get/doc/evaluation/{documentId} | evaluation data of the requested document |  |
 | GET    | /ml/get/training/data/ | training data (as String) | In [format of GermaNER](https://github.com/tudarmstadt-lt/GermaNER/wiki/File-Format) |
 | GET    | /ml/retrain/ | true if retraining was successful | starts the retraining process of GermaNER with the saved training data |
 | GET    | /ml/retrain/status | the time the training started (as String) |  |
