@@ -40,7 +40,7 @@ The integration repository contains a docker file which installs all components.
 2. Clone https://github.com/anon-ml/anonml-integration/tree/release and check out the release branch
 3. cd into ‚complete‘ and run `docker build . --build-arg user=yourgithubusername:yourgithubpassword --build-arg branch=release -t anonml/release --no-cache` (this might take a while)
 4. start with `docker run -p 9000:9000 -p 7000:7000 -p9333:9333 anonml/release` (takes some minutes as well)
-* open http://localhost:9000 to access the UI
-* use http://localhost:7000/admin to see the admin ui
-* use http://localhost:7000 to load the document management page
+* open http://localhost:9000/anonml to access the UI
+* use http://localhost:7000/anonmladmin/admin to see the admin ui
+* use http://localhost:7000/anonmladmin to load the document management page
 
