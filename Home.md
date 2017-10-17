@@ -44,3 +44,6 @@ The integration repository contains a docker file which installs all components.
 * use http://localhost:7000/anonmladmin/admin to see the admin ui
 * use http://localhost:7000/anonmladmin to load the document management page
 
+## Change Server context path
+To change the context paths of the admin and the web module it is necessary the `application.properties` files have to be changed. To keep the links between the UI pages working, it is necessary to let the other module know where to link. When for example the server context path of the admin ui is changed the `admin.contextPath` attribute of the application.properties file of the web module has to be adapted accordingly.
+
