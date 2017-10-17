@@ -14,9 +14,9 @@ To be able to run (e.g. with `spring-boot:run`) the machine learning module, it 
 1. `Clone` <https://github.com/tudarmstadt-lt/GermaNER>
 2. run `mvn clean install -Drat.skip=true` to install GermaNER in your local maven repository
 
-### Clone the Project
+### Install the project itself
 1. `Clone` anonml-recognition-ml from <https://github.com/anon-ml/anonml-recognition-ml.git>
-2. `mvn clean install`
+2. run `mvn clean install`
 
 ### Feature file
 1. [Download](https://github.com/tudarmstadt-lt/GermaNER/releases/download/germaNER0.9.1/data.zip) the feature file
