@@ -39,7 +39,7 @@ The integration repository contains a docker file which installs all components.
 1. Give docker about 6 GB of ram
 2. Clone https://github.com/anon-ml/anonml-integration/tree/release and check out the release branch
 3. cd into ‚complete‘ and run `docker build . --build-arg user=yourgithubusername:yourgithubpassword --build-arg branch=release -t anonml/release --no-cache` (this might take a while)
-4. start with `docker run -p 9000:9000 -p 7000:7000 -p9333:9333 anonml/release` (takes some minutes as well)
+4. start with `docker run -v DIR:/data/db -p 9000:9000 -p 7000:7000 -p9333:9333 anonml/release` (DIR is a path to a folder of your local file system to place the mongo db data in, takes some minutes as well)
 * open http://localhost:9000/anonml to access the UI
 * use http://localhost:7000/anonmladmin/admin to see the admin ui
 * use http://localhost:7000/anonmladmin to load the document management page
